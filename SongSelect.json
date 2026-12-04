@@ -3,7 +3,7 @@
   "DrawableInfo": {
     "global": [
       {
-        "Type": "osu.Game.Skinning.Components.BoxElement, osu.Game, Version=2026.1117.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.BoxElement, osu.Game, Version=2026.1204.0.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 97.17972,
           "y": 11.125259
@@ -25,7 +25,7 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1117.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1204.0.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 103.43701,
           "y": 12.41684
